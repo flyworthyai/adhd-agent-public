@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "content": "payer assurance maison",
+    "project": "Inbox",
+    "priority": 2,
+    "due": "2026-06-04"
+  },
+  {
+    "id": "2",
+    "content": "avancer thèse chapitre 2",
+    "project": "Inbox",
+    "priority": 3,
+    "due": "2026-06-05"
+  },
+  {
+    "id": "3",
+    "content": "idée agent pour relier projets",
+    "project": "Inbox",
+    "priority": 1
+  },
+  {
+    "id": "4",
+    "content": "préparer réunion marine nationale",
+    "project": "Inbox",
+    "priority": 1
+  },
+  {
+    "id": "5",
+    "content": "ranger sac crèche",
+    "project": "Famille",
+    "priority": 1
+  },
+  {
+    "id": "6",
+    "content": "ancienne tâche trop vague",
+    "project": "Inbox",
+    "priority": 1,
+    "postponed_count": 4
+  }
+]
+

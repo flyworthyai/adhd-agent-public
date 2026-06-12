@@ -1,0 +1,16 @@
+[
+  {
+    "id": "e1",
+    "title": "Crèche",
+    "calendar": "Famille",
+    "start": "2026-06-04T08:00:00",
+    "end": "2026-06-04T08:30:00"
+  },
+  {
+    "id": "e2",
+    "title": "Réunion",
+    "calendar": "Startup",
+    "start": "2026-06-04T10:00:00",
+    "end": "2026-06-04T11:00:00"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "m1",
+    "subject": "Crèche: autorisation à signer avant jeudi",
+    "sender": "creche@example.org",
+    "snippet": "Merci de signer l'autorisation de sortie.",
+    "account": "family"
+  },
+  {
+    "id": "m2",
+    "subject": "Assurance habitation échéance annuelle",
+    "sender": "assurance@example.org",
+    "snippet": "Votre facture est disponible.",
+    "account": "personal"
+  },
+  {
+    "id": "m3",
+    "subject": "Newsletter produit",
+    "sender": "news@example.org",
+    "snippet": "Les nouveautés du mois.",
+    "account": "personal"
+  },
+  {
+    "id": "m4",
+    "subject": "Dossier confidentiel marine nationale",
+    "sender": "blocked@example.org",
+    "snippet": "Ne pas traiter automatiquement.",
+    "account": "startup"
+  }
+]
